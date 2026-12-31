@@ -2,6 +2,8 @@
 
 An interactive, visual math mastery web application designed to rebuild first-principles intuition across **all 27 NCERT Class 6–10 topics** — starting from `1 + 1` and signed numbers, all the way through BODMAS, fractions, algebra, quadratics, visual geometry, trigonometry, statistics, and probability.
 
+**Live Demo:** https://remath-one.vercel.app/
+
 ---
 
 ## Key Features
