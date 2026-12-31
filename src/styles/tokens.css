@@ -1,0 +1,48 @@
+:root {
+  /* Pre-attentive hard-limited palette */
+  --color-accent: #2563EB;       /* Cobalt Blue — ONLY interactive, focused, or just-changed */
+  --color-accent-hover: #1D4ED8;
+  --color-accent-soft: #EFF6FF;  /* Subtle focus halo / small pill only */
+
+  --color-warning: #D97706;      /* Warm Amber — misconceptions, warnings, Level 2 nudges */
+  --color-warning-soft: #FFFBEB;
+
+  --color-success: #059669;      /* Emerald Green — verified mastery, First Green Floor */
+  --color-success-soft: #ECFDF5;
+
+  --color-error: #DC2626;        /* Muted Red — true errors, flagged root-cause nodes only */
+  --color-error-soft: #FEF2F2;
+
+  /* Glare-free light editorial surfaces */
+  --surface-canvas: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --surface-subtle: #F1F5F9;
+
+  /* Crisp 1px structural hairlines */
+  --border-hairline: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  /* Deep slate ink (WCAG AA 4.5:1+) */
+  --ink-primary: #0F172A;
+  --ink-secondary: #475569;
+  --ink-muted: #64748B;
+
+  /* Typography tokens (cleanly swappable) */
+  --font-ui: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-math: 'Atkinson Hyperlegible', 'Inter', system-ui, sans-serif;
+
+  /* Subtle elevation */
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.02);
+  --shadow-lift: 0 8px 24px -6px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
+
+  /* Motion timings */
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 0.22s;
+  --dur-med: 0.34s;
+  --dur-slow: 0.42s;
+}
+
+/* Optional global Atkinson mode swap */
+[data-font-mode='atkinson'] {
+  --font-ui: var(--font-math);
+}
